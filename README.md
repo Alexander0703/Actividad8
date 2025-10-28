@@ -24,13 +24,13 @@ python -m http.server 8000
 
 📁 Estructura del proyecto
 biblioteca-normandia/
-├── index.html          # Página principal
-├── catalogo.html       # Catálogo de libros
-├── registro.html       # Formulario de registro
-├── contacto.html       # Información de contacto
-├── biblioteca.jpg  # Imagen de la biblioteca
-├── mapa.jpeg       # Mapa de ubicación
-└── README.md           # Este archivo
+- index.html          # Página principal
+- catalogo.html       # Catálogo de libros
+- registro.html       # Formulario de registro
+- contacto.html       # Información de contacto
+- biblioteca.jpg      # Imagen de la biblioteca
+- mapa.jpeg           # Mapa de ubicación
+- README.md           # Este archivo
 
 
 🖥️ Páginas
